@@ -25,7 +25,7 @@ Independent test data must remain excluded from feature selection and model tuni
 ## Evaluation
 Performance is assessed using **MSE**, **RMSE**, and **\(R^2\)**. LOOCV metrics are calculated from the combined out-of-fold predictions.
 
-<img width="1274" height="754" alt="1-day prediction average temp" src="https://github.com/user-attachments/assets/1a26c71d-4cba-43aa-b7cf-0ed0f3ec7326" />
+<img width="1274" height="754" alt="1-day prediction average temp" src="Top_features.png" />
 
 Feature importance highlights predictive associations—not necessarily causal physical relationships. Findings apply to the evaluated bulk-superconductor subsets and do not directly establish performance on new material families or two-dimensional materials.
 

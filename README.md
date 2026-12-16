@@ -25,13 +25,13 @@ Independent test data must remain excluded from feature selection and model tuni
 ## Evaluation
 Performance is assessed using **MSE**, **RMSE**, and **\(R^2\)**. LOOCV metrics are calculated from the combined out-of-fold predictions.
 
-<img width="1274" height="754" alt="1-day prediction average temp" src="Top_features.png" />
+<img width="1274" height="754" alt="1-day prediction average temp" src="Top_feature.png" />
 
-Feature importance highlights predictive associations—not necessarily causal physical relationships. Findings apply to the evaluated bulk-superconductor subsets and do not directly establish performance on new material families or two-dimensional materials.
+Feature importance highlights predictive associations might not necessarily have causal physical relationships. Here our goal is to demonstrate the possibilities of extracting insightful features for understanding deeper mechanics in superconductors given small datasets circumstances
 
 ## Acknowledgements
 Thanks to Kam Hamidieh, NIMS, and the UCI Machine Learning Repository for making the data available.
 
 ---
 
-*Completed as part of a Physics mini-project at University College London.*
+*Completed as part of a Physics mini-project at National University of Singapore.*
